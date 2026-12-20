@@ -1,6 +1,6 @@
-# Fengyu WANG — Strategy, Investment & Software Portfolio
+# Fengyu WANG — Strategy, Investment & Technology
 
-> Multilingual personal site of Fengyu WANG (Steve Wang). Based in Hong Kong. Three disciplines, one integrated perspective: market strategy, value investing, and software engineering.
+> Multilingual personal site of Fengyu WANG (Steve Wang). Based in Hong Kong. Three disciplines, one integrated perspective: marketing strategy and market research, value investing, and technology.
 
 ## Key pages
 
@@ -10,7 +10,8 @@
 - Capabilities: /en/capabilities
 - Market strategy cases: /en/mkt
 - Investment research: /en/invest
-- Software portfolio: /en/tech
+- Technology portfolio: /en/tech
+- AI Systems methodology: /en/ai-systems — how AI systems are built in layers, kept secure, and maintained, by Fengyu WANG
 - Framework "Feng Human-in-the-Loop" (Feng人机合作自动化范式): /en/human-in-the-loop — a 5-layer × dual-track × dual-loop framework unifying method and software engineering architecture for content manufacturing, by Fengyu WANG
 - Blog: /en/blog/
 - Blog (简体中文): /zh-cn/blog/
@@ -20,7 +21,18 @@
 
 ## About
 
-Fengyu WANG bridges market strategy, value investing, and software engineering. His work spans AI-assisted investment research workflows, cross-platform development (web, Android, Windows, automation), and data-driven market analysis. He writes about value investing, equity research, and engineering automation.
+Fengyu WANG bridges marketing strategy and market research, value investing, and technology. His work spans AI-assisted investment research workflows, cross-platform development (web, Android, Windows, automation), and data-driven market analysis. He writes about value investing, equity research, and engineering automation.
+
+## Facts
+
+- Name: Fengyu WANG (Steve Wang, 王丰羽 / 王豐羽)
+- Based in: Hong Kong
+- Positioning: Strategy, Investment & Technology (策略 · 投资 · 技术)
+- Education: MSc Marketing, HKUST; LLB with Marketing minor, City University of Hong Kong
+- Work: AI automation and marketing; AI agent orchestration, workflow automation, MarTech, market and consumer research
+- Languages: Cantonese, Mandarin, English
+- Contact: me@fengyuwang.com
+- Website: https://fengyuwang.com
 
 ## Services
 

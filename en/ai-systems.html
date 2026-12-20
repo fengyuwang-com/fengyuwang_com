@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#0f172a"><meta name="format-detection" content="telephone=no"><title>AI Systems | Fengyu WANG</title><meta name="description" content="AI executes. Humans judge. How AI systems are built in layers, kept secure, and maintained without the builder.">
+	<meta property="og:description" content="AI executes. Humans judge. How AI systems are built in layers, kept secure, and maintained without the builder."><link rel="canonical" href="https://www.fengyuwang.com/en/ai-systems"><link rel="alternate" hreflang="en" href="/en/ai-systems"><link rel="alternate" hreflang="zh-CN" href="/zh-cn/ai-systems"><link rel="alternate" hreflang="zh-HK" href="/zh-hk/ai-systems"><link rel="alternate" hreflang="x-default" href="/en/ai-systems"><meta property="og:title" content="AI Systems | Fengyu WANG"><meta property="og:url" content="https://www.fengyuwang.com/en/ai-systems"><meta property="og:image" content="https://www.fengyuwang.com/assets/img/og-card.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="AI Systems | Fengyu WANG">
+	<meta name="twitter:description" content="AI executes. Humans judge. How AI systems are built in layers, kept secure, and maintained without the builder.">
+	<meta name="twitter:image" content="https://www.fengyuwang.com/assets/img/og-card.jpg"><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet"><link rel="icon" type="image/png" href="../assets/img/logo.png"><link rel="stylesheet" href="../assets/css/bootstrap.min.css"><link rel="stylesheet" href="../assets/css/animate.min.css"><link rel="stylesheet" href="../assets/css/meanmenu.css"><link rel="stylesheet" href="../assets/css/fontawesome.min.css"><link rel="stylesheet" href="../assets/css/magnific-popup.min.css"><link rel="stylesheet" href="../assets/css/owl.carousel.min.css"><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/responsive.css"><style>html{scroll-behavior:smooth}.page-wrap{background:#fff}.marketing-hero{text-align:center;padding:52px 0 40px}.marketing-hero h1{font-size:3rem;font-weight:800;margin-bottom:10px;color:#0f172a}.marketing-hero p{color:#64748b;font-size:1.1rem;line-height:1.8;max-width:640px;margin:0 auto}.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0 0 48px}.mkt-card{position:relative;border-radius:18px;overflow:hidden;height:160px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;background-size:cover;background-position:center;box-shadow:0 20px 50px -8px rgba(0,0,0,0.22),0 8px 20px -6px rgba(0,0,0,0.12)}.mkt-card::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.7));pointer-events:none}.mkt-card .card-content{position:relative;z-index:1;padding:22px 20px 20px;color:#fff}.mkt-card .card-content h3{font-size:1.2rem;font-weight:800;margin-bottom:3px}.mkt-card .card-content p{font-size:.82rem;color:rgba(255,255,255,.82);margin-bottom:12px;line-height:1.45}.card-btn{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:999px;color:#fff;font-size:.78rem;font-weight:600;padding:6px 14px;cursor:pointer;font-family:inherit;transition:background .2s;pointer-events:none}.content-block{position:relative;padding:44px 0 40px;margin-bottom:12px;background-color:#f5f5f7}.content-block:last-of-type{margin-bottom:0}.content-block.section-bg{background:var(--section-bg-img) center/cover no-repeat;background-color:#1e293b}.content-block.section-bg::after{content:'';position:absolute;inset:0;background:rgba(245,245,247,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);pointer-events:none}.content-block.section-bg .block-inner{position:relative;z-index:1}.section-card{background:rgba(255,255,255,.90);backdrop-filter:blur(8px);border-radius:18px;padding:32px;border:1px solid rgba(148,163,184,.10);box-shadow:0 4px 16px rgba(15,23,42,.06)}.block-inner{max-width:720px;margin:0 auto;padding:0 24px}.block-inner h2{font-size:1.6rem;font-weight:800;color:#0f172a;margin-bottom:6px}.block-subtitle{color:#2563eb;font-weight:600;font-size:.95rem;margin-bottom:14px}.block-inner p{color:#475569;line-height:1.85;margin-bottom:14px;font-size:.97rem}.block-inner ul{margin:0;padding-left:18px;color:#475569;line-height:1.85;font-size:.93rem}.block-inner ul li+li{margin-top:5px}.content-text-card{background:#fff;border-radius:14px;padding:20px 24px;border:1px solid rgba(148,163,184,.12)}.punchline{color:#2563eb;font-weight:700;font-size:1.05rem;margin-bottom:10px}.cap-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.stack-chip{display:inline-flex;padding:5px 12px;border-radius:999px;background:rgba(15,23,42,.06);color:#1e293b;font-size:.78rem;font-weight:600;border:1px solid rgba(148,163,184,.14)}.link-card{text-align:center;padding:48px 0 72px}.link-card p{color:#6b7280;margin-bottom:12px}.link-card .default-btn{min-width:200px}.ais-act{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#2563eb;margin-bottom:8px}.ais-diagram{margin:18px 0 6px}.ais-diagram svg{width:100%;height:auto;display:block}.ais-rows{display:flex;flex-direction:column;gap:8px;margin:16px 0 6px}.ais-row{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid rgba(148,163,184,.14);border-radius:14px;padding:14px 18px}.ais-row .ais-k{font-weight:800;color:#0f172a;min-width:118px;font-size:.93rem}.ais-row .ais-v{color:#475569;font-size:.93rem;line-height:1.75}.ais-row.ais-hot{border-color:rgba(37,99,235,.45)}.ais-row.ais-hot .ais-k{color:#2563eb}.ais-note{border:1px dashed rgba(37,99,235,.5);border-radius:14px;padding:16px 20px;margin-top:16px;background:rgba(37,99,235,.04)}.ais-note p{margin:0}.ais-close{font-weight:700;color:#0f172a;font-size:1.02rem;margin-top:18px}.ais-svg-t{fill:#0f172a;font-weight:800}.ais-svg-m{fill:#64748b}.ais-svg-a{fill:#2563eb;font-weight:800}.ais-svg-box{fill:#ffffff;stroke:rgba(148,163,184,.45)}.ais-svg-hot{fill:#ffffff;stroke:#2563eb;stroke-width:1.6}.ais-svg-line{stroke:#94a3b8;fill:none}.ais-svg-dot{fill:#2563eb}.ais-table{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:14px}.ais-table th{text-align:left;color:#0f172a;font-weight:800;padding:10px 12px;border-bottom:2px solid rgba(148,163,184,.3)}.ais-table td{color:#475569;line-height:1.7;padding:10px 12px;border-bottom:1px solid rgba(148,163,184,.16);vertical-align:top}body[data-theme="dark"] .page-wrap{background:#0a0e1a}body[data-theme="dark"] .content-block{background-color:#111827}body[data-theme="dark"] .content-block.section-bg{background-color:#0a0e1a}body[data-theme="dark"] .content-block.section-bg::after{background:rgba(17,24,39,.88);backdrop-filter:blur(20px)}body[data-theme="dark"] .marketing-hero h1{color:#e5ecf4}body[data-theme="dark"] .marketing-hero p{color:#9fb0c3}body[data-theme="dark"] .mkt-card{border:0;background-color:#0a0e1a;box-shadow:0 20px 50px -8px rgba(0,0,0,0.35),0 8px 20px -6px rgba(0,0,0,0.2)}body[data-theme="dark"] .block-inner h2{color:#e5ecf4}body[data-theme="dark"] .block-subtitle{color:#6b9aff}body[data-theme="dark"] .block-inner p,body[data-theme="dark"] .block-inner ul{color:#9fb0c3}body[data-theme="dark"] .section-card{background:rgba(30,41,59,.90);border-color:rgba(148,163,184,.20)}body[data-theme="dark"] .content-text-card{background:#0f172a}body[data-theme="dark"] .punchline{color:#6b9aff}body[data-theme="dark"] .stack-chip{background:rgba(148,163,184,.12);color:#e5ecf4;border-color:rgba(148,163,184,.10)}body[data-theme="dark"] .link-card p{color:#94a3b8}body[data-theme="dark"] .ais-act{color:#6b9aff}body[data-theme="dark"] .ais-row{background:#0f172a;border-color:rgba(148,163,184,.2)}body[data-theme="dark"] .ais-row .ais-k{color:#e5ecf4}body[data-theme="dark"] .ais-row .ais-v{color:#9fb0c3}body[data-theme="dark"] .ais-row.ais-hot{border-color:rgba(107,154,255,.55)}body[data-theme="dark"] .ais-row.ais-hot .ais-k{color:#6b9aff}body[data-theme="dark"] .ais-note{background:rgba(107,154,255,.06);border-color:rgba(107,154,255,.5)}body[data-theme="dark"] .ais-close{color:#e5ecf4}body[data-theme="dark"] .ais-svg-t{fill:#e5ecf4}body[data-theme="dark"] .ais-svg-m{fill:#94a3b8}body[data-theme="dark"] .ais-svg-a{fill:#6b9aff}body[data-theme="dark"] .ais-svg-box{fill:#0f172a;stroke:rgba(148,163,184,.4)}body[data-theme="dark"] .ais-svg-hot{fill:#0f172a;stroke:#6b9aff}body[data-theme="dark"] .ais-svg-line{stroke:#64748b}body[data-theme="dark"] .ais-svg-dot{fill:#6b9aff}body[data-theme="dark"] .ais-table th{color:#e5ecf4;border-bottom-color:rgba(148,163,184,.35)}body[data-theme="dark"] .ais-table td{color:#9fb0c3;border-bottom-color:rgba(148,163,184,.18)}@media(max-width:991px){.marketing-hero{padding:36px 24px}.marketing-hero h1{font-size:2.4rem}.card-grid{grid-template-columns:repeat(2,1fr)}.content-block{padding:36px 0 28px}.block-inner h2{font-size:1.4rem}}@media(max-width:599px){.marketing-hero{padding:28px 16px}.card-grid{grid-template-columns:1fr}.content-block{padding:28px 0 20px}.block-inner h2{font-size:1.25rem}.block-inner{padding-left:12px;padding-right:12px}.section-card{padding:20px}.content-text-card{padding-left:16px;padding-right:16px}.ais-row{flex-direction:column;gap:4px}.ais-row .ais-k{min-width:0}}</style></head>
+<body>
+<div id="shared-subpage-navbar" data-section="portfolio"></div>
+<script src="../assets/js/shared-subpage-navbar.js?v=26.10.01.01.00"></script>
+<div class="page-wrap">
+<div class="container">
+<div class="marketing-hero">
+<h1>AI Systems</h1>
+<p>AI executes. Humans judge. Layers, keys, and the discipline of checking output.</p>
+</div>
+<div class="card-grid">
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&q=80')" onclick="document.getElementById('complexity').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>Build in layers</h3><p>Complexity, managed one block at a time</p><button class="card-btn">Learn More</button></div></div>
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=600&q=80')" onclick="document.getElementById('belief').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>Data does not speak</h3><p>Beliefs decide what insight means</p><button class="card-btn">Learn More</button></div></div>
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80')" onclick="document.getElementById('question').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>No trade-off, no answer</h3><p>Effective questions give something up</p><button class="card-btn">Learn More</button></div></div>
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=600&q=80')" onclick="document.getElementById('structure').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>Frontend, backend, database</h3><p>What the system is made of</p><button class="card-btn">Learn More</button></div></div>
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1582139329536-e7284fece509?w=600&q=80')" onclick="document.getElementById('security').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>Who holds which key</h3><p>Security, explained with a house</p><button class="card-btn">Learn More</button></div></div>
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=600&q=80')" onclick="document.getElementById('updating').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>Again means rethink</h3><p>Git, PDCA, and the three kinds of stuck</p><button class="card-btn">Learn More</button></div></div>
+<div class="mkt-card" style="background-image:url('https://images.unsplash.com/photo-1555255707-c07966088b7b?w=600&q=80')" onclick="document.getElementById('appendix').scrollIntoView({behavior:'smooth'})">
+<div class="card-content"><h3>Agent = LLM + Harness</h3><p>Architecture and layers</p><button class="card-btn">Learn More</button></div></div>
+</div>
+</div>
+
+<div id="complexity" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<div class="ais-act">Act One · Why build it this way</div><h2>Build in layers</h2>
+<p class="block-subtitle">The Architecture of Complexity, Herbert Simon, 1962</p>
+<p>Complex systems are hierarchies. Each layer manages its own part, and layers meet through simple, standard interfaces, the way building blocks meet through studs of one standard size. Nothing inside a block needs to be known for the block to be used.</p>
+<div class="ais-diagram"><svg viewBox="0 0 640 250" role="img">
+<rect class="ais-svg-hot" x="120" y="8" width="400" height="52" rx="12"/>
+<text class="ais-svg-a" x="320" y="32" text-anchor="middle" font-size="16">Judgment</text>
+<text class="ais-svg-m" x="320" y="51" text-anchor="middle" font-size="12">What is wanted, and whether output is right</text>
+<text class="ais-svg-m" x="320" y="82" text-anchor="middle" font-size="12">↕ standard interface</text>
+<rect class="ais-svg-box" x="120" y="94" width="400" height="52" rx="12"/>
+<text class="ais-svg-t" x="320" y="118" text-anchor="middle" font-size="16">AI system</text>
+<text class="ais-svg-m" x="320" y="137" text-anchor="middle" font-size="12">Plans, executes, organizes</text>
+<text class="ais-svg-m" x="320" y="168" text-anchor="middle" font-size="12">↕ standard interface</text>
+<rect class="ais-svg-box" x="120" y="180" width="400" height="52" rx="12"/>
+<text class="ais-svg-t" x="320" y="204" text-anchor="middle" font-size="16">Tools and data</text>
+<text class="ais-svg-m" x="320" y="223" text-anchor="middle" font-size="12">Social accounts, reports, files</text>
+</svg></div>
+<p>Building piece by piece is the second half of the argument. A castle built in one pass falls apart in one knock, and the fault cannot even be located. A tower built first, then a wall, then joined: a wrong brick is removed, the castle stands.</p>
+<div class="content-text-card"><ul>
+<li><strong>Only the understood part gets built</strong>: the rest stays behind an interface.</li>
+<li><strong>Output is the judge</strong>: a layer earns trust by results that can be checked, not by internal detail.</li>
+<li><strong>Each piece stands alone</strong>: interruption costs the piece in hand, not the whole system.</li>
+</ul></div><p class="ais-close">Only the understood part gets built. Output decides.</p>
+</div></div></div>
+<div id="belief" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<h2>Data does not speak</h2>
+<p class="block-subtitle">Insight is subjective, and beliefs make data speak</p>
+<p>Insight is not read off data. Different schools of thought examine the same numbers and reach opposite conclusions, because the conclusion comes from the theory brought to the data.</p>
+<div class="ais-diagram"><svg viewBox="0 0 640 230" role="img">
+<rect class="ais-svg-box" x="220" y="8" width="200" height="54" rx="12"/>
+<text class="ais-svg-t" x="320" y="32" text-anchor="middle" font-size="15">Data</text>
+<text class="ais-svg-m" x="320" y="51" text-anchor="middle" font-size="12">The same sales numbers</text>
+<path class="ais-svg-line" d="M280 62 L170 104" stroke-width="1.5"/>
+<path class="ais-svg-line" d="M360 62 L470 104" stroke-width="1.5"/>
+<rect class="ais-svg-box" x="30" y="106" width="280" height="86" rx="12"/>
+<text class="ais-svg-t" x="170" y="132" text-anchor="middle" font-size="15">Belief: brand</text>
+<text class="ais-svg-m" x="170" y="156" text-anchor="middle" font-size="13">Invest more in brand advertising</text>
+<rect class="ais-svg-box" x="330" y="106" width="280" height="86" rx="12"/>
+<text class="ais-svg-t" x="470" y="132" text-anchor="middle" font-size="15">Belief: conversion</text>
+<text class="ais-svg-m" x="470" y="156" text-anchor="middle" font-size="13">Fix the landing page first</text>
+<text class="ais-svg-m" x="320" y="220" text-anchor="middle" font-size="12.5">Same data, opposite insights. The difference is the belief.</text>
+</svg></div>
+<p>Three questions come before any request for insight. What theory is believed? What result is wanted? By what standard will the insight be judged right or wrong?</p>
+<div class="ais-note"><p>Without a theory, AI output is the average opinion of the internet, not insight. Calculation follows the theory; choosing the theory is human work. A theory must also be falsifiable by results. A position no result could change is a preference, not a theory.</p></div><p class="ais-close">Data does not speak. Beliefs make it speak.</p>
+</div></div></div>
+<div id="question" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<h2>No trade-off, no answer</h2>
+<p class="block-subtitle">What makes a question to AI effective</p>
+<p>"How do I make money?" is not an effective question. Everything is wanted and nothing is given up, so nothing needs deciding, and the answer stays generic.</p>
+<div class="ais-rows">
+<div class="ais-row"><div class="ais-k">Vague question</div><div class="ais-v">"How do I make money?" → "Work hard, learn skills, find opportunities." True, and useless.</div></div>
+<div class="ais-row ais-hot"><div class="ais-k">Question with trade-offs</div><div class="ais-v">"Ten hours a week, no capital, no sales. Which one skill for the next six months, and what stops?" → an answer that can be acted on.</div></div>
+</div>
+<div class="content-text-card"><ul>
+<li><strong>Who it is for</strong>: a named audience, not everyone.</li>
+<li><strong>What is given up</strong>: the sacrifice is stated, not hidden.</li>
+<li><strong>Which lines cannot be crossed</strong>: hard constraints, named in advance.</li>
+<li><strong>How the answer is judged</strong>: the standard exists before the answer arrives.</li>
+</ul></div><p class="ais-close">No trade-off, no answer. Without a system, good answers are not followed through.</p>
+</div></div></div>
+<div id="structure" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<div class="ais-act">Act Two · What is owned</div><h2>Bricks are provided. Plans are not.</h2>
+<p class="block-subtitle">Frontend, backend, database, and the limits of platforms</p>
+<div class="ais-diagram"><svg viewBox="0 0 640 250" role="img">
+<rect class="ais-svg-hot" x="120" y="8" width="400" height="52" rx="12"/>
+<text class="ais-svg-a" x="320" y="32" text-anchor="middle" font-size="16">Frontend</text>
+<text class="ais-svg-m" x="320" y="51" text-anchor="middle" font-size="12">What is seen and clicked: the dashboard</text>
+<text class="ais-svg-m" x="320" y="82" text-anchor="middle" font-size="12">↕</text>
+<rect class="ais-svg-box" x="120" y="94" width="400" height="52" rx="12"/>
+<text class="ais-svg-t" x="320" y="118" text-anchor="middle" font-size="16">Backend</text>
+<text class="ais-svg-m" x="320" y="137" text-anchor="middle" font-size="12">Fetches through APIs, organizes, calculates</text>
+<text class="ais-svg-m" x="320" y="168" text-anchor="middle" font-size="12">↕</text>
+<rect class="ais-svg-box" x="120" y="180" width="400" height="52" rx="12"/>
+<text class="ais-svg-t" x="320" y="204" text-anchor="middle" font-size="16">Database</text>
+<text class="ais-svg-m" x="320" y="223" text-anchor="middle" font-size="12">Where data is stored</text>
+</svg></div>
+<p>The backend fetches data through APIs from social platforms and search, and stores it in the database. Sometimes a platform refuses the data. That is the platform limitation, not the system limitation. A closed door is reported plainly and worked around where possible; a door kept shut by the platform stays shut.</p>
+<p>Data analysis cannot be built in advance. Analysis depends on what is to be analyzed and what need it serves, which returns to needs and plan. The system supplies the bricks; the analysis is the building.</p>
+<div class="ais-note"><p>Running costs are real: API and AI usage are charged by use. Usage-based services need a budget cap and a balance alert; exhausted credit stops updates.</p></div><p class="ais-close">The system provides bricks. What gets built is the plan.</p>
+</div></div></div>
+<div id="security" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1582139329536-e7284fece509?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<h2>Who holds which key</h2>
+<p class="block-subtitle">Security, explained with a house</p>
+<div class="ais-diagram"><svg viewBox="0 0 640 250" role="img">
+<rect class="ais-svg-box" x="40" y="20" width="560" height="210" rx="14"/>
+<text class="ais-svg-t" x="70" y="52" font-size="16">Living room</text>
+<text class="ais-svg-m" x="70" y="74" font-size="12.5">Everyday data and reports</text>
+<rect class="ais-svg-box" x="180" y="60" width="400" height="150" rx="12"/>
+<text class="ais-svg-t" x="210" y="92" font-size="16">Bedroom</text>
+<text class="ais-svg-m" x="210" y="114" font-size="12.5">Internal documents</text>
+<rect class="ais-svg-hot" x="340" y="104" width="210" height="86" rx="12"/>
+<text class="ais-svg-a" x="445" y="140" text-anchor="middle" font-size="16">Safe</text>
+<text class="ais-svg-m" x="445" y="162" text-anchor="middle" font-size="12.5">Most sensitive material</text>
+<text class="ais-svg-m" x="320" y="246" text-anchor="middle" font-size="12.5">A different key for every door</text>
+</svg></div><div class="ais-rows">
+<div class="ais-row"><div class="ais-k">Two ways in</div><div class="ais-v">Entry happens two ways: a key was given, or a key was found. Accounts, passwords, and API keys are the keys.</div></div>
+<div class="ais-row"><div class="ais-k">Smallest key</div><div class="ais-v">A guest key opens the living room only. The smallest key that does the job is the right key; report readers do not need the safe key.</div></div>
+<div class="ais-row"><div class="ais-k">Keys left lying around</div><div class="ais-v">Passwords in code, group chats, or screenshots are a key taped to the front door.</div></div>
+<div class="ais-row"><div class="ais-k">Lost key, new lock</div><div class="ais-v">Revocation and reset happen at once, without waiting. After any entry, everything is assumed seen.</div></div>
+<div class="ais-row ais-hot"><div class="ais-k">Silent copies</div><div class="ais-v">Digital keys copy silently; a copied API key leaves no sign. Keys rotate regularly, and departure means same-day revocation.</div></div>
+</div><p class="ais-close">Security is not a wall. Security is knowing who holds which key.</p>
+</div></div></div>
+<div id="updating" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<div class="ais-act">Act Three · How maintenance works</div><h2>Again means rethink</h2>
+<p class="block-subtitle">Git, PDCA, and the three kinds of stuck</p>
+<p>Every system needs updating. Two mechanisms cover it: version control for the work itself, and a loop for working with AI.</p>
+<div class="ais-rows">
+<div class="ais-row"><div class="ais-k">Pull</div><div class="ais-v">Download the latest version, before starting work.</div></div>
+<div class="ais-row ais-hot"><div class="ais-k">Commit</div><div class="ais-v">Save a checkpoint and record what changed. Checkpoints are restorable; breakage is recoverable.</div></div>
+<div class="ais-row"><div class="ais-k">Push</div><div class="ais-v">Upload, so the latest version exists beyond one machine.</div></div>
+</div><div class="ais-diagram"><svg viewBox="0 0 420 320" role="img">
+<defs><marker id="aisarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<path class="ais-svg-line" d="M262 62 A108 108 0 0 1 318 118" stroke-width="1.5" marker-end="url(#aisarr)"/>
+<path class="ais-svg-line" d="M318 202 A108 108 0 0 1 262 258" stroke-width="1.5" marker-end="url(#aisarr)"/>
+<path class="ais-svg-line" d="M158 258 A108 108 0 0 1 102 202" stroke-width="1.5" marker-end="url(#aisarr)"/>
+<path class="ais-svg-line" d="M102 118 A108 108 0 0 1 158 62" stroke-width="1.5" marker-end="url(#aisarr)"/>
+<circle class="ais-svg-hot" cx="210" cy="52" r="36"/>
+<text class="ais-svg-a" x="210" y="50" text-anchor="middle" font-size="15">Plan</text>
+<text class="ais-svg-m" x="210" y="68" text-anchor="middle" font-size="11">Plan</text>
+<circle class="ais-svg-box" cx="318" cy="160" r="36"/>
+<text class="ais-svg-t" x="318" y="158" text-anchor="middle" font-size="15">Do</text>
+<text class="ais-svg-m" x="318" y="176" text-anchor="middle" font-size="11">AI executes</text>
+<circle class="ais-svg-box" cx="210" cy="268" r="36"/>
+<text class="ais-svg-t" x="210" y="266" text-anchor="middle" font-size="15">Check</text>
+<text class="ais-svg-m" x="210" y="284" text-anchor="middle" font-size="11">Human checks</text>
+<circle class="ais-svg-box" cx="102" cy="160" r="36"/>
+<text class="ais-svg-t" x="102" y="158" text-anchor="middle" font-size="15">Act</text>
+<text class="ais-svg-m" x="102" y="176" text-anchor="middle" font-size="11">Say it again</text>
+<text class="ais-svg-t" x="210" y="152" text-anchor="middle" font-size="13">Bugs are normal</text>
+<text class="ais-svg-m" x="210" y="172" text-anchor="middle" font-size="11.5">Every system has them;</text>
+<text class="ais-svg-m" x="210" y="189" text-anchor="middle" font-size="11.5">only the finding is early or late</text>
+</svg></div><div class="ais-rows">
+<div class="ais-row ais-hot"><div class="ais-k">Plan</div><div class="ais-v">The current situation is understood first; then an actionable plan is set, including what the AI is being asked to do.</div></div>
+<div class="ais-row"><div class="ais-k">Do</div><div class="ais-v">AI executes, following the plan.</div></div>
+<div class="ais-row"><div class="ais-k">Check</div><div class="ais-v">Human verification, with method: spot-check items by hand, compare totals, test once against a known answer. Wrong numbers can look right.</div></div>
+<div class="ais-row"><div class="ais-k">Act</div><div class="ais-v">What is wrong gets stated plainly, and the loop runs again from Plan.</div></div>
+</div><div class="ais-note"><p>Repeated Again loops mean stop and classify. One: the plan is wrong, and the goal needs rethinking. Two: the prompt is unclear, nine times out of ten; good prompts get recorded and kept together for reuse. Three: the outside will not give it, a platform refusal or a tool limit; no prompt fixes that, and the plan changes instead.</p></div><div class="ais-note"><p>Delivery has one principle: accounts, keys, and payment sit in the name of the people who run the system, and whoever maintains it has operated it once by hand. A system that does not depend on its builder keeps running.</p></div><p class="ais-close">AI does the work. Humans keep watch. A bug gets said again.</p>
+</div></div></div>
+<div id="appendix" class="content-block section-bg" style="--section-bg-img:url('https://images.unsplash.com/photo-1555255707-c07966088b7b?w=1000&q=80')">
+<div class="block-inner"><div class="section-card">
+<div class="ais-act">Appendix · Architecture</div><h2>Agent = LLM + Harness</h2>
+<p class="block-subtitle">Jensen Huang: the model thinks, the rest decides what it can touch</p>
+<div class="ais-rows">
+<div class="ais-row"><div class="ais-k">Model</div><div class="ais-v">The brain. Rented from providers, interchangeable; models change every few months.</div></div>
+<div class="ais-row ais-hot"><div class="ais-k">Harness</div><div class="ais-v">The manager around the brain: instructions, memory, and the observe-reason-act loop. The part built in-house.</div></div>
+<div class="ais-row"><div class="ais-k">Sandbox</div><div class="ais-v">The locked room. Only designated files and systems are reachable.</div></div>
+<div class="ais-row"><div class="ais-k">Knowledge</div><div class="ais-v">The data the agent may see. The sensitive part, controlled by classification.</div></div>
+<div class="ais-row"><div class="ais-k">Tools and skills</div><div class="ais-v">Hands and manuals. A tool is a capability; a skill is the instruction for when and how to use it, the company way.</div></div>
+</div><div class="ais-rows">
+<div class="ais-row ais-hot"><div class="ais-k">Top layer</div><div class="ais-v">Most sensitive material. Local model, nothing leaves the machine.</div></div>
+<div class="ais-row"><div class="ais-k">Middle layer</div><div class="ais-v">Confidential material. Major cloud providers under enterprise terms.</div></div>
+<div class="ais-row"><div class="ais-k">Bottom layer</div><div class="ais-v">Public material. General AI services, fast and inexpensive.</div></div>
+</div><div class="ais-diagram"><svg viewBox="0 0 420 300" role="img">
+<polygon class="ais-svg-line" points="210,42 66,248 354,248" stroke-width="1.5"/>
+<line class="ais-svg-line" x1="210" y1="42" x2="210" y2="180" stroke-dasharray="3 4"/>
+<line class="ais-svg-line" x1="66" y1="248" x2="210" y2="180" stroke-dasharray="3 4"/>
+<line class="ais-svg-line" x1="354" y1="248" x2="210" y2="180" stroke-dasharray="3 4"/>
+<circle class="ais-svg-dot" cx="210" cy="42" r="5"/>
+<circle class="ais-svg-dot" cx="66" cy="248" r="5"/>
+<circle class="ais-svg-dot" cx="354" cy="248" r="5"/>
+<circle class="ais-svg-dot" cx="210" cy="180" r="6"/>
+<text class="ais-svg-t" x="210" y="26" text-anchor="middle" font-size="15">Security</text>
+<text class="ais-svg-m" x="210" y="64" text-anchor="middle" font-size="11">top layer</text>
+<text class="ais-svg-t" x="60" y="272" text-anchor="middle" font-size="15">Value</text>
+<text class="ais-svg-m" x="60" y="289" text-anchor="middle" font-size="11">bottom layer, fast</text>
+<text class="ais-svg-t" x="360" y="272" text-anchor="middle" font-size="15">Cost</text>
+<text class="ais-svg-m" x="360" y="289" text-anchor="middle" font-size="11">spend where it matters</text>
+<text class="ais-svg-a" x="210" y="163" text-anchor="middle" font-size="12.5">The balance</text>
+</svg></div><p>Cost, value, and security form a triangle: pushing any corner moves the other two. Layers let each kind of data sit at its own point. The data layer also decides how much freedom an activity gets: the more sensitive the data, the less freedom. Research runs on public data with broad freedom; controlled experimentation uses synthetic or anonymised data in isolated environments; live deployment touches confidential data within a narrow scope, with human review on consequential actions.</p>
+<p class="ais-close">Safe first, useful second. The order does not change.</p>
+</div></div></div>
+
+<div class="link-card">
+<p>Systems sit inside a wider engineering practice.</p>
+<a class="default-btn" href="/en/tech.html">View Tech Portfolio →</a>
+</div>
+</div>
+<div id="shared-site-footer" class="bg-grey"></div>
+<script src="../assets/js/shared-site-footer.js"></script>
+<script src="../assets/js/jquery.min.js"></script><script src="../assets/js/bootstrap.min.js"></script><script src="../assets/js/jquery.meanmenu.js"></script><script src="../assets/js/owl.carousel.min.js"></script><script src="../assets/js/main.js"></script>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>(function(){var btn=document.getElementById("backToTop");if(!btn)return;window.addEventListener("scroll",function(){if(window.scrollY>300)btn.classList.add("show");else btn.classList.remove("show")}})();</script>
+</body>
+</html>

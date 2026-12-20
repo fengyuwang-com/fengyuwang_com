@@ -1,6 +1,6 @@
-# Fengyu WANG — Strategy, Investment & Software Portfolio
+# Fengyu WANG — Strategy, Investment & Technology
 
-> Multilingual personal site of Fengyu WANG (Steve Wang). Based in Hong Kong. Three disciplines, one integrated perspective: market strategy, value investing, and software engineering.
+> Multilingual personal site of Fengyu WANG (Steve Wang). Based in Hong Kong. Three disciplines, one integrated perspective: marketing strategy and market research, value investing, and technology.
 
 ## Key pages
 
@@ -10,7 +10,8 @@
 - Capabilities: /en/capabilities
 - Market strategy cases: /en/mkt
 - Investment research: /en/invest
-- Software portfolio: /en/tech
+- Technology portfolio: /en/tech
+- AI Systems methodology: /en/ai-systems — how AI systems are built in layers, kept secure, and maintained, by Fengyu WANG
 - Framework "Feng Human-in-the-Loop" (Feng人机合作自动化范式): /en/human-in-the-loop — a 5-layer × dual-track × dual-loop framework unifying method and software engineering architecture for content manufacturing, by Fengyu WANG
 - Blog: /en/blog/
 - Blog (简体中文): /zh-cn/blog/
@@ -19,7 +20,18 @@
 
 ## About
 
-Fengyu WANG bridges market strategy, value investing, and software engineering. His work spans AI-assisted investment research workflows, cross-platform development (web, Android, Windows, automation), and data-driven market analysis. He writes about value investing, equity research, and engineering automation.
+Fengyu WANG bridges marketing strategy and market research, value investing, and technology. His work spans AI-assisted investment research workflows, cross-platform development (web, Android, Windows, automation), and data-driven market analysis. He writes about value investing, equity research, and engineering automation.
+
+## Facts
+
+- Name: Fengyu WANG (Steve Wang, 王丰羽 / 王豐羽)
+- Based in: Hong Kong
+- Positioning: Strategy, Investment & Technology (策略 · 投资 · 技术)
+- Education: MSc Marketing, HKUST; LLB with Marketing minor, City University of Hong Kong
+- Work: AI automation and marketing; AI agent orchestration, workflow automation, MarTech, market and consumer research
+- Languages: Cantonese, Mandarin, English
+- Contact: me@fengyuwang.com
+- Website: https://fengyuwang.com
 
 ## Services
 
@@ -37,10 +49,10 @@ Three practice areas: Market Strategy & Cases (brand strategy, consumer insight,
 # Full page contents
 
 
-## Fengyu WANG | Strategy, Investment & Software Portfolio
+## Fengyu WANG | Strategy, Investment & Technology
 URL: https://fengyuwang.com/en/
 
-Identify Real Needs → Create Value → Scale Systems Market Strategy · Value Investing · Software Engineering Three domains, one underlying chain. Explore the three tracks → View capabilities → Software Projects From investment framework to content production to server management — three systems built independently. FengInvest A seven-layer state machine that enforces discipline: 62 tools, 52 backtested assertions, 13 million rows of market data. Learn more → FengMedia From copy to poster to video — a one-stop content creation pipeline. Learn more → FlyGo Turn a Windows PC into a full NAS server with complete NAS functionality. View technical work → Market strategy, investing, and code — one integrated perspective Three disciplines inform every project I take on. Whether it is a product launch, an investment thesis, or a software build, I bring the same cross-section lens — markets, capital, and technology — and use it to help teams reach sharper, more grounded decisions. Learn about my capabilities → View method framework → Fengyu WANG (Back row) Explore by track Between Science & Art Market Strategy & Cases Real brand cases, consumer insight, and go-to-market planning — from strategic framing to practical recommendations. View market cases → Buy Companies, Not Lottery Tickets Research & Valuation Long-term judgment built on value investing, business analysis, and AI-assisted research workflows. Explore investment research → From Problem to Delivery Engineering & Automation Cross-platform development, automation systems, and AI-driven tools — from web to desktop to embedded. View technical portfolio → Blog Insights & Thoughts Market strategy, value investing, and software engineering — frameworks drawn from real projects and decisions, not abstract theory. Browse articles → Social Articles & Updates Thoughts on markets, technology, and the connections between them — condensed into a few minutes' reads. Follow on LinkedIn → ↑
+Identify Real Needs → Create Value → Scale Systems Strategy · Investment · Technology Three domains, one underlying chain. Explore the three tracks → View capabilities → Software Projects From investment framework to content production to server management — three systems built independently. FengInvest A seven-layer state machine that enforces discipline: 62 tools, 52 backtested assertions, 13 million rows of market data. Learn more → FengMedia From copy to poster to video — a one-stop content creation pipeline. Learn more → FlyGo Turn a Windows PC into a full NAS server with complete NAS functionality. View technical work → Market strategy, investing, and code — one integrated perspective Three disciplines inform every project I take on. Whether it is a product launch, an investment thesis, or a software build, I bring the same cross-section lens — markets, capital, and technology — and use it to help teams reach sharper, more grounded decisions. Learn about my capabilities → View method framework → Fengyu WANG (Back row) Explore by track Between Science & Art Market Strategy & Cases Real brand cases, consumer insight, and go-to-market planning — from strategic framing to practical recommendations. View market cases → Buy Companies, Not Lottery Tickets Research & Valuation Long-term judgment built on value investing, business analysis, and AI-assisted research workflows. Explore investment research → From Problem to Delivery Engineering & Automation Cross-platform development, automation systems, and AI-driven tools — from web to desktop to embedded. View technical portfolio → Blog Insights & Thoughts Strategy, investment, and technology — frameworks drawn from real projects and decisions, not abstract theory. Browse articles → Social Articles & Updates Thoughts on markets, technology, and the connections between them — condensed into a few minutes' reads. Follow on LinkedIn → ↑
 
 
 ## Skills & Capabilities | Fengyu WANG
@@ -73,10 +85,10 @@ URL: https://fengyuwang.com/en/human-in-the-loop
 Feng Human-in-the-Loop Structure: Quick Answers 5-Tier Dual-Track Dual-Loop Content Manufacturing Framework 1. Too Much Content? Drop silos, build systems Control costs, prioritize risk Value delivery, data-driven Embrace artistry, uphold principles 2. What Are the Core Assets? Private corpus Compute calibration model Risk control baseline Vertical LLM 3. How Do Human and AI Collaborate? Human anchors, machines execute Controlled pipeline Hard gates Parameter tuning intervention 4. What Drives It Beyond Philosophy? A bidirectional closed-loop system A data-driven engine An agentic hub An omni-integration base From minimal framework to full capability structure View Capabilities → ↑
 
 
-## Fengyu WANG | Strategy, Investment & Software Portfolio
+## Fengyu WANG | Strategy, Investment & Technology
 URL: https://fengyuwang.com/zh-cn/
 
-识别真需求 → 创造价值 → 系统复制 市场策略 · 价值投资 · 软件工程 三个领域，从同一个底层链条延伸出来。 探索三条主线 → 了解能力结构 → 软件项目 从投资框架到内容生产到服务器管理——独立完成的三个系统 FengInvest 七层状态机强迫执行纪律：62 个工具、52 条回测论断、1300 万行行情数据。 了解详情 → FengMedia 从文案到海报再到视频——内容创作的一站式流程。 了解详情 → FlyGo 把 Windows 电脑变成完整的 NAS 服务器，获得完整的 NAS 功能。 查看技术作品 → 市场策略、投资与代码——一体化视角 三个领域贯穿我的每个项目。无论是产品发布、投资研究还是软件构建，我都带着市场、资本与技术三个视角，帮助团队做出更敏锐、更扎实的判断。 了解我的能力 → 查看方法框架 → 王丰羽（后排） 按主线浏览网站 科学与艺术之间 市场策略与案例 真实品牌案例、消费者洞察与上市规划——从战略框架到实操建议。 查看市场案例 → 买公司，不是买彩票 研究与估值 以价值投资、商业分析与 AI 辅助研究为支撑的长期判断。 探索投资研究 → 从问题到交付 工程与自动化 跨平台开发、自动化系统与 AI 驱动工具——从 Web 到桌面到嵌入式。 查看技术作品 → 博客 洞察与思考 市场策略、价值投资与软件工程——来自真实项目与决策的框架，而非抽象理论。 浏览文章 → 社交动态 文章与更新 关于市场、技术及两者关联的思考——浓缩为几分钟可读完的短文。 关注 LinkedIn → ↑
+识别真需求 → 创造价值 → 系统复制 策略 · 投资 · 技术 三个领域，从同一个底层链条延伸出来。 探索三条主线 → 了解能力结构 → 软件项目 从投资框架到内容生产到服务器管理——独立完成的三个系统 FengInvest 七层状态机强迫执行纪律：62 个工具、52 条回测论断、1300 万行行情数据。 了解详情 → FengMedia 从文案到海报再到视频——内容创作的一站式流程。 了解详情 → FlyGo 把 Windows 电脑变成完整的 NAS 服务器，获得完整的 NAS 功能。 查看技术作品 → 市场策略、投资与代码——一体化视角 三个领域贯穿我的每个项目。无论是产品发布、投资研究还是软件构建，我都带着市场、资本与技术三个视角，帮助团队做出更敏锐、更扎实的判断。 了解我的能力 → 查看方法框架 → 王丰羽（后排） 按主线浏览网站 科学与艺术之间 市场策略与案例 真实品牌案例、消费者洞察与上市规划——从战略框架到实操建议。 查看市场案例 → 买公司，不是买彩票 研究与估值 以价值投资、商业分析与 AI 辅助研究为支撑的长期判断。 探索投资研究 → 从问题到交付 工程与自动化 跨平台开发、自动化系统与 AI 驱动工具——从 Web 到桌面到嵌入式。 查看技术作品 → 博客 洞察与思考 策略、投资与技术——来自真实项目与决策的框架，而非抽象理论。 浏览文章 → 社交动态 文章与更新 关于市场、技术及两者关联的思考——浓缩为几分钟可读完的短文。 关注 LinkedIn → ↑
 
 
 ## 能力结构 | 王丰羽 Fengyu WANG
@@ -109,10 +121,10 @@ URL: https://fengyuwang.com/zh-cn/human-in-the-loop
 Feng人机合作自动化范式 极简解答 一套框架，四问四答 一、内容过剩怎么办？ 弃单点，建系统 控成本，重风控 重交付，数据驱动 讲艺术，重理念 二、核心资产是什么？ 私有语料库 算力精算模 风控标准线 垂直大模型 三、人机怎么协作？ 人定锚，机干活 受控管线 硬性门禁 调参介入 四、除理念靠什么？ 靠"双向闭环"系统 靠"数据驱动引擎" 靠"智能体中枢" 靠"全域融合阵地" 从极简框架到完整能力结构 查看能力结构 → ↑
 
 
-## Fengyu WANG | Strategy, Investment & Software Portfolio
+## Fengyu WANG | Strategy, Investment & Technology
 URL: https://fengyuwang.com/zh-hk/
 
-識別真需求 → 創造價值 → 系統複製 市場策略 · 價值投資 · 軟件工程 三個領域，從同一個底層鏈條延伸出來。 探索三條主線 → 了解能力結構 → 軟件項目 從投資框架到內容生產到服務器管理——獨立完成的三個系統 FengInvest 七層狀態機強迫執行紀律：62 個工具、52 條回測論斷、1300 萬行行情數據。 了解詳情 → FengMedia 從文案到海報再到視頻——內容創作的一站式流程。 了解詳情 → FlyGo 把 Windows 電腦變成完整的 NAS 服務器，獲得完整的 NAS 功能。 查看技術作品 → 市場策略、投資與代碼——一體化視角 三個領域貫穿我的每個項目。無論是產品發布、投資研究還是軟件構建，我都帶著市場、資本與技術三個視角，幫助團隊做出更敏銳、更扎實的判斷。 了解我的能力 → 查看方法框架 → 王豐羽（後排） 瀏覽主線 科學與藝術之間 市場策略與案例 真實品牌案例、消費者洞察與上市規劃——從戰略框架到實操建議。 查看市場案例 → 買公司，不是買彩票 研究與估值 以價值投資、商業分析與 AI 輔助研究為支撐的長期判斷。 探索投資研究 → 從問題到交付 工程與自動化 跨平台開發、自動化系統與 AI 驅動工具——從 Web 到桌面到嵌入式。 查看技術作品 → 網誌 洞察與思考 市場策略、價值投資與軟件工程——來自真實項目與決策的框架，而非抽象理論。 瀏覽文章 → 社交動態 文章與更新 關於市場、技術及兩者關聯的思考——濃縮為幾分鐘可讀完的短文。 關注 LinkedIn → ↑
+識別真需求 → 創造價值 → 系統複製 策略 · 投資 · 技術 三個領域，從同一個底層鏈條延伸出來。 探索三條主線 → 了解能力結構 → 軟件項目 從投資框架到內容生產到服務器管理——獨立完成的三個系統 FengInvest 七層狀態機強迫執行紀律：62 個工具、52 條回測論斷、1300 萬行行情數據。 了解詳情 → FengMedia 從文案到海報再到視頻——內容創作的一站式流程。 了解詳情 → FlyGo 把 Windows 電腦變成完整的 NAS 服務器，獲得完整的 NAS 功能。 查看技術作品 → 市場策略、投資與代碼——一體化視角 三個領域貫穿我的每個項目。無論是產品發布、投資研究還是軟件構建，我都帶著市場、資本與技術三個視角，幫助團隊做出更敏銳、更扎實的判斷。 了解我的能力 → 查看方法框架 → 王豐羽（後排） 瀏覽主線 科學與藝術之間 市場策略與案例 真實品牌案例、消費者洞察與上市規劃——從戰略框架到實操建議。 查看市場案例 → 買公司，不是買彩票 研究與估值 以價值投資、商業分析與 AI 輔助研究為支撐的長期判斷。 探索投資研究 → 從問題到交付 工程與自動化 跨平台開發、自動化系統與 AI 驅動工具——從 Web 到桌面到嵌入式。 查看技術作品 → 網誌 洞察與思考 策略、投資與技術——來自真實項目與決策的框架，而非抽象理論。 瀏覽文章 → 社交動態 文章與更新 關於市場、技術及兩者關聯的思考——濃縮為幾分鐘可讀完的短文。 關注 LinkedIn → ↑
 
 
 ## 能力結構 | 王豐羽 Fengyu WANG
