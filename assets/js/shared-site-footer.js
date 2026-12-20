@@ -26,7 +26,7 @@
 
   var copy = {
     en: {
-      desc: 'Hong Kong-based strategist, investor, and software builder working across market growth, investment research, and technical delivery. My Email: me@fengyuwang.com',
+      desc: 'Fengyu WANG — Strategy, Investment & Technology. Marketing strategy and market research, value investing, and technology, based in Hong Kong.',
       quickLinks: 'Quick Links',
       about: 'About Me',
       contact: 'Contact',
@@ -35,12 +35,12 @@
       contactInfo: 'Contact Information',
       email: 'Email',
       location: 'Location',
-      locationValue: 'Mong Kok, Hong Kong',
+      locationValue: 'Hong Kong',
       copyright: '2026 - Fengyu WANG \'Steve\'. All Rights Reserved.',
       homeHref: '/en/index.html'
     },
     'zh-cn': {
-      desc: '\u5e38\u9a7b\u9999\u6e2f\uff0c\u540c\u65f6\u4ece\u4e8b\u5e02\u573a\u7b56\u7565\u3001\u6295\u8d44\u7814\u7a76\u4e0e\u8f6f\u4ef6\u4ea4\u4ed8\u7684\u5de5\u4f5c\u8005\u3002\u64c5\u957f\u7528\u6280\u672f\u548c\u6570\u636e\u63a8\u52a8\u589e\u957f\u4e0e\u6548\u7387\u3002\u6211\u7684\u90ae\u7bb1\uff1ame@fengyuwang.com',
+      desc: '王丰羽 — 策略 · 投资 · 技术。常驻香港，从事市场策略与研究、价值投资与技术工作。',
       quickLinks: '\u5feb\u901f\u94fe\u63a5',
       about: '\u5173\u4e8e\u6211',
       contact: '\u8054\u7cfb',
@@ -49,12 +49,12 @@
       contactInfo: '\u8054\u7cfb\u4fe1\u606f',
       email: '\u7535\u5b50\u90ae\u4ef6',
       location: '\u6240\u5728\u5730',
-      locationValue: 'Mong Kok, Hong Kong',
+      locationValue: 'Hong Kong',
       copyright: '2026 - Fengyu WANG \'Steve\'. All Rights Reserved.',
       homeHref: '/zh-cn/index.html'
     },
     'zh-hk': {
-      desc: '\u5e38\u99d0\u9999\u6e2f\uff0c\u540c\u6642\u5f9e\u4e8b\u5e02\u5834\u7b56\u7565\u3001\u6295\u8cc7\u7814\u7a76\u8207\u8edf\u4ef6\u4ea4\u4ed8\u7684\u5de5\u4f5c\u8005\u3002\u64c5\u9577\u7528\u6280\u8853\u548c\u6578\u64da\u63a8\u52d5\u589e\u9577\u8207\u6548\u7387\u3002\u6211\u7684\u90f5\u7bb1\uff1ame@fengyuwang.com',
+      desc: '王豐羽 — 策略 · 投資 · 技術。常駐香港，從事市場策略與研究、價值投資與技術工作。',
       quickLinks: '\u5feb\u901f\u93c8\u63a5',
       about: '\u95dc\u65bc\u6211',
       contact: '\u806f\u7d61',
@@ -63,7 +63,7 @@
       contactInfo: '\u806f\u7d61\u4fe1\u606f',
       email: '\u96fb\u5b50\u90f5\u4ef6',
       location: '\u6240\u5728\u5730',
-      locationValue: 'Mong Kok, Hong Kong',
+      locationValue: 'Hong Kong',
       copyright: '2026 - Fengyu WANG \'Steve\'. All Rights Reserved.',
       homeHref: '/zh-hk/index.html'
     }
@@ -86,10 +86,11 @@
     '        <div class="single-footer-widget site-footer-widget">',
     '          <div class="footer-heading"><h3>' + labels.quickLinks + '</h3></div>',
     '          <ul class="footer-quick-links">',
-    '            <li><a href="' + home + '#about">' + labels.about + '</a></li>',
-    '            <li><a href="' + home + '#contact">' + labels.contact + '</a></li>',
-    '            <li><a href="' + home + '#services">' + labels.services + '</a></li>',
-    '            <li><a href="' + home.replace("index.html", "tech.html") + '">' + labels.portfolio + '</a></li>',
+            '            <li><a href="' + home.replace("index.html", "mkt.html") + '">' + (lang === 'en' ? 'Strategy' : '策略') + '</a></li>',
+            '            <li><a href="' + home.replace("index.html", "invest.html") + '">' + (lang === 'en' ? 'Investment' : (lang === 'zh-cn' ? '投资' : '投資')) + '</a></li>',
+            '            <li><a href="' + home.replace("index.html", "tech.html") + '">' + (lang === 'en' ? 'Technology' : (lang === 'zh-cn' ? '技术' : '技術')) + '</a></li>',
+            '            <li><a href="' + home.replace("index.html", "ai-systems.html") + '">AI Systems</a></li>',
+            '            <li><a href="/' + lang + '/blog/">' + (lang === 'en' ? 'Blog' : '博客') + '</a></li>',
     '            <li><a href="https://www.bilibili.com/video/BV1oW4y1i7qf" target="_blank" rel="noopener noreferrer" style="font-style:italic;font-weight:700;">' + (lang === 'en' ? '&ldquo;Think different.&rdquo;' : (lang === 'zh-cn' ? '&ldquo;不同凡想&rdquo;' : '\u300c不同凡想\u300d')) + '</a></li>',
     '          </ul>',
     '        </div>',
@@ -98,6 +99,8 @@
     '        <div class="single-footer-widget site-footer-widget">',
     '          <div class="footer-heading"><h3>' + labels.contactInfo + '</h3></div>',
     '          <div class="footer-info-contact"><h5>' + labels.email + '</h5><span><a href="mailto:me@fengyuwang.com">me@fengyuwang.com</a></span></div>',
+          '          <div class="footer-info-contact"><h5>GitHub</h5><span><a href="https://github.com/fengyuwang-com" target="_blank" rel="noopener noreferrer">github.com/fengyuwang-com</a></span></div>',
+          '          <div class="footer-info-contact"><h5>LinkedIn</h5><span><a href="https://linkedin.com/in/fengyuwang-com" target="_blank" rel="noopener noreferrer">linkedin.com/in/fengyuwang-com</a></span></div>',
     '          <div class="footer-info-contact"><h5>' + labels.location + '</h5><span>' + labels.locationValue + '</span></div>',
     '        </div>',
     '      </div>',
