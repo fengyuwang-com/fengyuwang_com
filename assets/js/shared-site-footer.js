@@ -26,7 +26,7 @@
 
   var copy = {
     en: {
-      desc: 'Hong Kong-based strategist, investor, and software builder working across market growth, investment research, and technical delivery. My Email: fengyuwang1@outlook.com',
+      desc: 'Hong Kong-based strategist, investor, and software builder working across market growth, investment research, and technical delivery. My Email: me@fengyuwang.com',
       quickLinks: 'Quick Links',
       about: 'About Me',
       contact: 'Contact',
@@ -40,7 +40,7 @@
       homeHref: '/en/index.html'
     },
     'zh-cn': {
-      desc: '\u5e38\u9a7b\u9999\u6e2f\uff0c\u540c\u65f6\u4ece\u4e8b\u5e02\u573a\u7b56\u7565\u3001\u6295\u8d44\u7814\u7a76\u4e0e\u8f6f\u4ef6\u4ea4\u4ed8\u7684\u5de5\u4f5c\u8005\u3002\u64c5\u957f\u7528\u6280\u672f\u548c\u6570\u636e\u63a8\u52a8\u589e\u957f\u4e0e\u6548\u7387\u3002\u6211\u7684\u90ae\u7bb1\uff1afengyuwang1@outlook.com',
+      desc: '\u5e38\u9a7b\u9999\u6e2f\uff0c\u540c\u65f6\u4ece\u4e8b\u5e02\u573a\u7b56\u7565\u3001\u6295\u8d44\u7814\u7a76\u4e0e\u8f6f\u4ef6\u4ea4\u4ed8\u7684\u5de5\u4f5c\u8005\u3002\u64c5\u957f\u7528\u6280\u672f\u548c\u6570\u636e\u63a8\u52a8\u589e\u957f\u4e0e\u6548\u7387\u3002\u6211\u7684\u90ae\u7bb1\uff1ame@fengyuwang.com',
       quickLinks: '\u5feb\u901f\u94fe\u63a5',
       about: '\u5173\u4e8e\u6211',
       contact: '\u8054\u7cfb',
@@ -54,7 +54,7 @@
       homeHref: '/zh-cn/index.html'
     },
     'zh-hk': {
-      desc: '\u5e38\u99d0\u9999\u6e2f\uff0c\u540c\u6642\u5f9e\u4e8b\u5e02\u5834\u7b56\u7565\u3001\u6295\u8cc7\u7814\u7a76\u8207\u8edf\u4ef6\u4ea4\u4ed8\u7684\u5de5\u4f5c\u8005\u3002\u64c5\u9577\u7528\u6280\u8853\u548c\u6578\u64da\u63a8\u52d5\u589e\u9577\u8207\u6548\u7387\u3002\u6211\u7684\u90f5\u7bb1\uff1afengyuwang1@outlook.com',
+      desc: '\u5e38\u99d0\u9999\u6e2f\uff0c\u540c\u6642\u5f9e\u4e8b\u5e02\u5834\u7b56\u7565\u3001\u6295\u8cc7\u7814\u7a76\u8207\u8edf\u4ef6\u4ea4\u4ed8\u7684\u5de5\u4f5c\u8005\u3002\u64c5\u9577\u7528\u6280\u8853\u548c\u6578\u64da\u63a8\u52d5\u589e\u9577\u8207\u6548\u7387\u3002\u6211\u7684\u90f5\u7bb1\uff1ame@fengyuwang.com',
       quickLinks: '\u5feb\u901f\u93c8\u63a5',
       about: '\u95dc\u65bc\u6211',
       contact: '\u806f\u7d61',
@@ -97,7 +97,7 @@
     '      <div class="col-lg-4 offset-lg-1 col-md-6 col-sm-6">',
     '        <div class="single-footer-widget site-footer-widget">',
     '          <div class="footer-heading"><h3>' + labels.contactInfo + '</h3></div>',
-    '          <div class="footer-info-contact"><h5>' + labels.email + '</h5><span><a href="mailto:fengyuwang1@outlook.com">fengyuwang1@outlook.com</a></span></div>',
+    '          <div class="footer-info-contact"><h5>' + labels.email + '</h5><span><a href="mailto:me@fengyuwang.com">me@fengyuwang.com</a></span></div>',
     '          <div class="footer-info-contact"><h5>' + labels.location + '</h5><span>' + labels.locationValue + '</span></div>',
     '        </div>',
     '      </div>',
